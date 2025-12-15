@@ -1,0 +1,455 @@
+/* STYLE FOR ALL OF THE PROFIL DISPLAY (sistem, peralatan, supplier, pengguna */
+body {
+    background: #f2f6fa;
+    font-family: "Segoe UI", sans-serif;
+    color: #12384c;
+}
+
+/* ===========================
+   PROFIL SISTEM LISTING PAGE
+   =========================== */
+
+/* Main page header */
+.main-header {
+  color: #004b73;
+  background: #ffffff;
+  font-weight: 700;
+  font-size: 24px;
+  padding: 18px 25px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Card container */
+.profil-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #d9e2ec;
+    padding: 25px;
+    width: auto;
+}
+
+/* Section title */
+.title-section {
+    font-size: 20px;
+    font-weight: 600;
+    color: #006EA0;
+}
+
+.profil-table {
+    font-size: 0.9rem;
+}
+
+.profil-table th {
+    background-color: #f8f9fa;
+}
+
+/* TABLE */
+.sistem-table thead {
+    background: #f2f6fb;
+    font-weight: 600;
+}
+
+.sistem-table th {
+    padding: 14px;
+    color: #004b73;
+    font-size: 0.95rem;
+}
+
+.sistem-table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.sistem-table tbody tr:hover {
+    background: #f7fbff;
+}
+
+/* Add button */
+.add-btn {
+    background-color: #0077A8;
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.add-btn:hover {
+    background-color: #004b73;
+    color: #fff;
+}
+
+/* TABLE STYLE */
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* Table header color */
+.custom-table thead {
+    background: #006EA0;
+    color: #fff;
+}
+.custom-table thead th {
+    padding: 14px;
+    font-weight: 600;
+}
+
+/* Table rows */
+.custom-table tbody tr {
+    background-color: #ffffff;
+    transition: 0.15s;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #EDF7FF;
+}
+
+/* Table cells */
+.custom-table td {
+    padding: 12px;
+}
+
+/* STATUS BADGE */
+.status-badge {
+    background: #0096C7;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* ACTION BUTTONS */
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-outline-danger {
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.btn-outline-primary:hover {
+    background: #0d6efd;
+    color: white;
+}
+
+.btn-outline-secondary:hover {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-outline-danger:hover {
+    background: #dc3545;
+    color: white;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: #fff;
+}
+
+.view-btn {
+    background: #0096C7;
+}
+.view-btn:hover {
+    background: #0077A8;
+}
+
+.edit-btn {
+    background: #006EA0;
+}
+.edit-btn:hover {
+    background: #004b73;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+.delete-btn:hover {
+    background: #b02a37;
+}
+
+
+/* ===========================
+   VIEW SISTEM PAGE
+   =========================== */
+.sticky-top {
+border-bottom: 1px solid #d5e3ef;
+}
+
+/* FULL WIDTH PAGE */
+.container-fluid {
+    width: 100%;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.view-main-header {
+    background: #004b73;
+    color: white;
+    font-size: 22px;
+    padding: 16px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.view-section-box {
+    background: #ffffff;
+    border: 1px solid #d5e3ef;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.view-section-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: #004b73;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d7e8f5;
+    margin-bottom: 20px;
+}
+
+.view-label-title {
+    font-weight: 600;
+    color: #003d5c;
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Wrapper for label + value */
+.info-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 6px 0;
+}
+
+.info-label {
+    width: 220px;
+    font-weight: 600;
+    color: #003d5c;
+    font-size: 15px;
+}
+
+.info-value {
+    color: #212529;
+    font-size: 15px;
+}
+
+/* Better table visuals */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #006EA0;
+    color: white;
+    font-size: 15px;
+}
+
+.table tbody tr td {
+    padding: 12px 14px;
+    vertical-align: middle;
+}
+
+/* Objective box */
+.objective-box {
+    background: #f7fbff;
+    border-left: 4px solid #0077A8;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.section-label {
+    font-size: 17px;
+    font-weight: 700;
+    color: #003d5c;
+    margin-bottom: 12px;
+    padding-left: 4px;
+}
+
+.info-group {
+    margin-bottom: 22px;
+}
+
+.sub-label {
+    font-weight: 780;
+    color: #006EA0;
+    margin-top: 10px;
+    margin-bottom: 6px;
+}
+
+.info-multi-box {
+    background: #f9fcff;
+    border: 1px solid #dbe7f3;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+}
+
+.color-tag {
+    display: inline-block;
+    background: #dff4ff;
+    color: #005f87;
+    padding: 4px 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+/* Compact colored tags beside header */
+.status-tag, .jenis-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.info-row .objective-box,
+.info-row .info-multi-box {
+    margin-top: 0 !important;
+}
+
+.info-row .sub-label {
+    padding-top: 3px;
+}
+
+.btn-warning {
+    padding: 6px 14px;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+
+/* ===========================
+   EDIT SISTEM PAGE
+   =========================== */
+
+.edit-sistem-page {
+    padding: 20px;
+    background: #f5f7fa;
+}
+
+.page-header-box {
+    background: #004b73;
+    color: white;
+    font-size: 22px;
+    padding: 16px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.page-header-icon {
+    font-size: 1.4rem;
+    color: white;
+}
+
+.page-title {
+    margin: 0;
+    font-weight: 600;
+}
+
+.edit-sistem-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 35px;
+    border: 1px solid #e5e5e5;
+}
+
+/* FORM SECTIONS */
+.form-section {
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+}
+
+.section-heading {
+    font-size: 21px;
+    font-weight: 700;
+    color: #004b73;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.section-heading i {
+    font-size: 1.2rem;
+    color: #004b73;
+}
+
+.section-subheading {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* FORM INPUTS */
+.edit-sistem-form .form-label {
+    font-weight: 500;
+    color: #444;
+}
+
+.edit-sistem-form .form-control,
+.edit-sistem-form .form-select {
+    border-radius: 10px;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    transition: all .2s ease;
+}
+
+.edit-sistem-form .form-control:focus,
+.edit-sistem-form .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 4px rgba(13,110,253,0.15);
+}
+
+/* NEW SUPPLIER BOX */
+.new-supplier-box {
+    background: #f0f6ff;
+    border-left: 4px solid #0d6efd;
+}
+
+.new-supplier-title {
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.form-footer .btn-save {
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-outline-secondary {
+    border-radius: 10px !important;
+    padding: 10px 18px;
+}
+
+

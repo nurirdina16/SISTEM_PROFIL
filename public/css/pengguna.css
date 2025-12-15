@@ -1,0 +1,108 @@
+/* Main page header */
+.main-header {
+  color: #004b73;
+  font-weight: 700;
+  font-size: 24px;
+  padding: 18px 25px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Card that wraps the whole form */
+.tambah-pengguna-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 35px 45px;
+  width: 100%;
+  max-width: none; /* Make form wider */
+  margin: 0 auto;    /* Center the form */
+}
+
+/* ================================
+   FORM FIELD LAYOUT
+   ================================ */
+
+form .row {
+  margin-top: 10px;
+}
+
+form label {
+  font-weight: 600;
+  color: #003d5c;
+  margin-bottom: 6px;
+}
+
+form .form-control,
+form select.form-control {
+  border-radius: 10px;
+  padding: 10px 14px;
+  border: 1px solid #b8c6d1;
+  transition: all 0.2s ease-in-out;
+}
+
+form .form-control:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 0 3px rgba(0,120,182,0.2);
+}
+
+/* ================================
+   BUTTON STYLING
+   ================================ */
+
+.btn-primary {
+  background-color: #0077b6;
+  border-radius: 10px;
+  padding: 10px 22px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #005f8b;
+}
+
+.btn-secondary {
+  border-radius: 10px;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+
+/* ================================
+   SECTION TITLE (inside card)
+   ================================ */
+
+.section-title {
+  font-size: 20px !important;
+  font-weight: 700;
+  color: #004b73 !important;
+  margin-left: 5px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Increase gap from left boundary */
+.profil-card {
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+}
+
+/* ================================
+   RESPONSIVE ADJUSTMENT
+   ================================ */
+
+@media (max-width: 768px) {
+  .tambah-pengguna-card {
+    padding: 25px 25px;
+  }
+
+  .main-header {
+    margin-left: 0;
+    font-size: 20px;
+  }
+}
